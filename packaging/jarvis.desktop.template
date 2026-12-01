@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=JARVIS
+Comment=AI desktop assistant
+Exec=/bin/bash -c 'cd __PROJECT_DIR__ && ./scripts/run.sh'
+Icon=utilities-terminal
+Terminal=false
+Type=Application
+Categories=Utility;ArtificialIntelligence;
+StartupNotify=true
